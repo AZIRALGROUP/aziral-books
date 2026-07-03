@@ -38,7 +38,7 @@ export default function AboutContent() {
 
         <h2>Кто мы</h2>
         <p>
-          Aziral — небольшая софтверная студия из Алматы, Казахстан. Мы также развиваем{' '}
+          Aziral — небольшая софтверная студия из Астаны, Казахстан. Мы также развиваем{' '}
           <a href='https://aziral.com'>aziral.com</a> (ИТ-услуги и обучение),{' '}
           <a href='https://crm.aziral.shop'>CRM</a> и другие продукты, которые можно найти на
           главном сайте.
@@ -106,7 +106,7 @@ export default function AboutContent() {
 
       <h2>Who we are</h2>
       <p>
-        Aziral is a small software studio based in Almaty, Kazakhstan. We also run{' '}
+        Aziral is a small software studio based in Astana, Kazakhstan. We also run{' '}
         <a href='https://aziral.com'>aziral.com</a> (IT services and training),{' '}
         <a href='https://crm.aziral.shop'>CRM</a>, and a few other products you can find from the
         main site.
