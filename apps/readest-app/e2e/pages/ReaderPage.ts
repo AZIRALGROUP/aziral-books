@@ -44,6 +44,24 @@ export class ReaderPage extends BasePage {
     await this.page.waitForURL(/\/reader/);
     await this.viewer.waitFor({ state: 'visible' });
     await this.foliateView.waitFor({ state: 'attached' });
+    await this.dismissTutorial();
+  }
+
+  /**
+   * Dismiss the first-time reader tutorial modal if it appears.
+   *
+   * `ReaderTutorial` shows once per fresh `settings.readerTutorialDismissed`
+   * state, which every e2e test starts with (unset) since each test gets a
+   * fresh browser context. Its `ModalPortal` backdrop covers the whole
+   * viewport and intercepts all pointer events, so it must be closed before
+   * any other click in the reader.
+   */
+  private async dismissTutorial(): Promise<void> {
+    const skipButton = this.page.getByRole('dialog').getByRole('button', { name: 'Skip' });
+    await skipButton.waitFor({ state: 'visible', timeout: 3000 }).catch(() => {});
+    if (await skipButton.isVisible().catch(() => false)) {
+      await skipButton.click();
+    }
   }
 
   // --- chrome (auto-hidden header / footer bars) ---
