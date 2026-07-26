@@ -19,7 +19,9 @@
         { "path": "**/.readest-test-sandbox-tauri" },
         { "path": "**/.readest-test-sandbox-tauri/**" },
         { "path": "**/Readest" },
-        { "path": "**/Readest/**" }
+        { "path": "**/Readest/**" },
+        { "path": "**/src/__tests__/fixtures/data" },
+        { "path": "**/src/__tests__/fixtures/data/**" }
       ]
     },
     "os:default",
