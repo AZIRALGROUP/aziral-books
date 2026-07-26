@@ -19,6 +19,9 @@ export default function LegalLayout({ children }: { children: React.ReactNode })
             <Link href='/legal/privacy' className='hover:text-gray-900'>
               Privacy
             </Link>
+            <Link href='/legal/offer' className='hover:text-gray-900'>
+              Offer
+            </Link>
             <Link href='/legal/about' className='hover:text-gray-900'>
               About
             </Link>
@@ -29,7 +32,7 @@ export default function LegalLayout({ children }: { children: React.ReactNode })
       <main className='mx-auto max-w-3xl px-6 py-12 leading-relaxed'>{children}</main>
       <footer className='border-t border-gray-200'>
         <div className='mx-auto max-w-3xl px-6 py-6 text-sm text-gray-500'>
-          © {new Date().getFullYear()} Aziral · Almaty, Kazakhstan ·{' '}
+          © {new Date().getFullYear()} IE AZIRAL · BIN/IIN 040607550701 · Astana, Kazakhstan ·{' '}
           <a href='mailto:hello@aziral.com' className='underline hover:text-gray-900'>
             hello@aziral.com
           </a>

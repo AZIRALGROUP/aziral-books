@@ -14,9 +14,9 @@ export default function PrivacyContent() {
         <p className='text-sm text-gray-500'>Последнее обновление: {UPDATED}</p>
 
         <p>
-          Aziral Books — онлайн-читалка и OPDS-каталог, которыми управляет компания Aziral (Алматы,
-          Казахстан). Эта Политика описывает, что мы собираем, зачем, где это хранится и какие у вас
-          есть права. Мы стараемся писать честно и коротко.
+          Aziral Books — онлайн-читалка и OPDS-каталог, которыми управляет ИП AZIRAL (БИН/ИИН
+          040607550701, г. Астана, Казахстан). Эта Политика описывает, что мы собираем, зачем, где
+          это хранится и какие у вас есть права. Мы стараемся писать честно и коротко.
         </p>
 
         <h2>1. Какие данные мы собираем</h2>
@@ -182,7 +182,8 @@ export default function PrivacyContent() {
 
         <h2>11. Контакты</h2>
         <p>
-          Aziral, Алматы, Казахстан · <a href='mailto:hello@aziral.com'>hello@aziral.com</a>
+          ИП AZIRAL, БИН/ИИН 040607550701, г. Астана, Казахстан ·{' '}
+          <a href='mailto:hello@aziral.com'>hello@aziral.com</a>
         </p>
       </article>
     );
@@ -194,9 +195,10 @@ export default function PrivacyContent() {
       <p className='text-sm text-gray-500'>Last updated: {UPDATED}</p>
 
       <p>
-        Aziral Books is an online ebook reader and OPDS catalogue operated by Aziral, Almaty,
-        Kazakhstan. This Notice describes what we collect, why, where it lives, and the controls you
-        have. We try to keep it honest and short.
+        Aziral Books is an online ebook reader and OPDS catalogue operated by Individual
+        Entrepreneur AZIRAL (BIN/IIN 040607550701, Astana, Kazakhstan). This Notice describes what
+        we collect, why, where it lives, and the controls you have. We try to keep it honest and
+        short.
       </p>
 
       <h2>1. Data we collect</h2>
@@ -364,7 +366,8 @@ export default function PrivacyContent() {
 
       <h2>11. Contact</h2>
       <p>
-        Aziral, Almaty, Kazakhstan · <a href='mailto:hello@aziral.com'>hello@aziral.com</a>
+        Individual Entrepreneur AZIRAL, BIN/IIN 040607550701, Astana, Kazakhstan ·{' '}
+        <a href='mailto:hello@aziral.com'>hello@aziral.com</a>
       </p>
     </article>
   );

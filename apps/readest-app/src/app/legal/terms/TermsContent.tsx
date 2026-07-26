@@ -16,8 +16,9 @@ export default function TermsContent() {
         <p>
           Добро пожаловать в Aziral Books (&laquo;<strong>Aziral Books</strong>&raquo;, &laquo;
           <strong>мы</strong>&raquo;, &laquo;<strong>нас</strong>&raquo;) — онлайн-читалку и
-          OPDS-каталог, которым управляет компания Aziral (Алматы, Казахстан). Используя сервис по
-          адресу <a href='https://books.aziral.com'>books.aziral.com</a> (&laquo;
+          OPDS-каталог, которым управляет ИП AZIRAL (БИН/ИИН 040607550701, г. Астана, Казахстан).
+          Используя сервис по адресу <a href='https://books.aziral.com'>books.aziral.com</a>{' '}
+          (&laquo;
           <strong>Сервис</strong>&raquo;), вы соглашаетесь с настоящими Условиями. Если вы не
           согласны — не используйте Сервис.
         </p>
@@ -117,13 +118,13 @@ export default function TermsContent() {
         <h2>11. Применимое право</h2>
         <p>
           Настоящие Условия регулируются законодательством Республики Казахстан. Споры
-          рассматриваются в судах города Алматы.
+          рассматриваются в судах города Астаны.
         </p>
 
         <h2>12. Контакты</h2>
         <p>
-          Вопросы? Пишите на <a href='mailto:hello@aziral.com'>hello@aziral.com</a> или по адресу
-          Aziral, Алматы, Казахстан.
+          Вопросы? Пишите на <a href='mailto:hello@aziral.com'>hello@aziral.com</a> или по адресу ИП
+          AZIRAL, БИН/ИИН 040607550701, г. Астана, Казахстан.
         </p>
       </article>
     );
@@ -137,9 +138,10 @@ export default function TermsContent() {
       <p>
         Welcome to Aziral Books (&ldquo;<strong>Aziral Books</strong>&rdquo;, &ldquo;
         <strong>we</strong>&rdquo;, &ldquo;<strong>our</strong>&rdquo;, &ldquo;
-        <strong>us</strong>&rdquo;), an online ebook reader and OPDS catalogue operated by Aziral,
-        based in Almaty, Kazakhstan. By accessing or using the service available at{' '}
-        <a href='https://books.aziral.com'>books.aziral.com</a> (the &ldquo;<strong>Service</strong>
+        <strong>us</strong>&rdquo;), an online ebook reader and OPDS catalogue operated by
+        Individual Entrepreneur AZIRAL (BIN/IIN 040607550701, Astana, Kazakhstan). By accessing or
+        using the service available at <a href='https://books.aziral.com'>books.aziral.com</a> (the
+        &ldquo;<strong>Service</strong>
         &rdquo;), you agree to these Terms. If you do not agree, do not use the Service.
       </p>
 
@@ -235,13 +237,13 @@ export default function TermsContent() {
       <h2>11. Governing law</h2>
       <p>
         These Terms are governed by the laws of the Republic of Kazakhstan, without regard to its
-        conflict-of-laws principles. Disputes will be heard in the courts of Almaty.
+        conflict-of-laws principles. Disputes will be heard in the courts of Astana.
       </p>
 
       <h2>12. Contact</h2>
       <p>
-        Questions? Email <a href='mailto:hello@aziral.com'>hello@aziral.com</a> or write to Aziral,
-        Almaty, Kazakhstan.
+        Questions? Email <a href='mailto:hello@aziral.com'>hello@aziral.com</a> or write to
+        Individual Entrepreneur AZIRAL, BIN/IIN 040607550701, Astana, Kazakhstan.
       </p>
     </article>
   );
